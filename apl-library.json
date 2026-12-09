@@ -1,20 +1,20 @@
 {
-  "name": "python_minifier",
-  "package": "python_minifier",
-  "version": "1.0.0",
-  "title": "مكتبة python_minifier — مكتبة python_minifier للغة APL للغة APL",
-  "description": "مكتبة python_minifier للغة APL. كلمات عربية للغة APL تلف حزمة python_minifier.",
-  "entry": "python_minifier_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python_minifier"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_minifier"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_minifier"
+ "name": "python_minifier",
+ "package": "python_minifier",
+ "version": "1.0.0",
+ "title": "مكتبة python_minifier للغة APL",
+ "description": "مكتبة python_minifier للغة APL. كلمات عربية للغة APL تلف حزمة python_minifier.",
+ "entry": "python_minifier_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python_minifier"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_minifier"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_minifier"
 }
