@@ -3,7 +3,7 @@
  "package": "python_minifier",
  "version": "1.0.0",
  "title": "مكتبة python_minifier للغة APL",
- "description": "مكتبة python_minifier للغة APL. كلمات عربية للغة APL تلف حزمة python_minifier.",
+ "description": "تصغير شيفرة بايثون بأسماء عربية: الشجرة والتحويل.",
  "entry": "python_minifier_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
